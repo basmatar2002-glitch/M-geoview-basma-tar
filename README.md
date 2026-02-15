@@ -1,3 +1,16 @@
+
+## Features
+
+- Geographic data visualization
+- Regional and provincial information
+- Municipal and place data management
+- Road network information
+
+## How to Use
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/basmatar2002-glitch/M-geoview-basma.git
 Files Description
 index.html: Main entry point of the application
 style.css: Styling and layout for the interface
